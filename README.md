@@ -11,7 +11,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7c7cf0.svg?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Python-3.11%2B-7c7cf0.svg?style=flat-square" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/Dependencies-none-7c7cf0.svg?style=flat-square" alt="Zero dependencies">
-  <a href="https://www.skool.com/evolving-ai-hub?utm_source=github&utm_medium=readme&utm_campaign=voice-agent-prompts&utm_content=community"><img src="https://img.shields.io/badge/Community-Evolving_AI_Hub-7c7cf0.svg?style=flat-square" alt="Community: Evolving AI Hub"></a>
+  <a href="https://www.skool.com/evolving-ai-hub?utm_source=github&utm_medium=readme&utm_campaign=voice-agent-prompts&utm_content=community"><img src="https://img.shields.io/badge/Community-AI_Business_OS-7c7cf0.svg?style=flat-square" alt="Community: AI Business OS"></a>
   <a href="https://rizzdial.com/booked?utm_source=github&utm_medium=readme&utm_campaign=voice-agent-prompts&utm_content=done-for-you"><img src="https://img.shields.io/badge/Done_for_you-RizzDial-7c7cf0.svg?style=flat-square" alt="Done for you: RizzDial"></a>
 </p>
 
@@ -257,7 +257,7 @@ No. RizzDial is a commercial platform. Only this repository's code and prompts a
 
 ### How do I get help?
 
-Ask in the [Evolving AI Hub](https://www.skool.com/evolving-ai-hub?utm_source=github&utm_medium=readme&utm_campaign=voice-agent-prompts&utm_content=community), James Hill's free Skool community. For file-specific questions, open a GitHub issue.
+Ask in the [AI Business OS](https://www.skool.com/evolving-ai-hub?utm_source=github&utm_medium=readme&utm_campaign=voice-agent-prompts&utm_content=community), James Hill's free Skool community. For file-specific questions, open a GitHub issue.
 
 ## Going further
 
